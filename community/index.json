@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T11:57:29Z",
+  "updated": "2026-12-06T12:04:56Z",
   "scripts": [
     {
       "id": "wickline-ema-cross-signals",
@@ -365,6 +365,27 @@
       "file": "scripts/61-wavetrend-step-filter.js",
       "size": 4994,
       "sha256": "32fafc8ccbca3e0fd096266f30d8e09665b81833bb482926e4c042e1148123a7"
+    },
+    {
+      "id": "62-ema-21-55-100-200",
+      "issue": 62,
+      "name": "均线组 (EMA 21/55/100/200)",
+      "description": "经典多周期指数移动平均线组合（EMA 21/55/100/200），通过四色阶梯粗细清晰区分短期动量、中期波段支撑与长期牛熊分界线，参数面板支持自由微调周期。",
+      "kind": "indicator",
+      "tags": [
+        "ema",
+        "moving-average",
+        "trend",
+        "ribbon",
+        "support-resistance"
+      ],
+      "author": "gpu7825-arch",
+      "created": "2026-12-06T12:04:31Z",
+      "updated": "2026-12-06T12:04:56Z",
+      "likes": 0,
+      "file": "scripts/62-ema-21-55-100-200.js",
+      "size": 780,
+      "sha256": "ad5d92845e70962bc1e72206e5bdd584b5908ad33b5fe4a030be9fa24bf32afc"
     }
   ]
 }
